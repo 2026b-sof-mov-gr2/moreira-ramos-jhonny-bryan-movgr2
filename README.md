@@ -9,6 +9,7 @@
 > |---|---|---|
 > | [`FilaCero-Interfaces/`](FilaCero-Interfaces) | Proyecto: 17 interfaces de la app en Flutter | [FilaCero_Interfaces.mp4](docs/FilaCero_Interfaces.mp4) |
 > | [`FilaCero-CRUD/`](FilaCero-CRUD) | Examen: CRUD en memoria de pedidos y platos ([README](FilaCero-CRUD/README.md)) | [FilaCero_CRUD.mp4](docs/FilaCero_CRUD.mp4) |
+> | [`FilaCero-T06/`](FilaCero-T06) | Taller T.06: red (JSONPlaceholder), persistencia SQLite / Hive CE y secretos ([README](FilaCero-T06/README.md)) | [Capturas](docs/capturas_t06) |
 
 
 ## Descripción
